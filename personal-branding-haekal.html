@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Haekal Maulana A. | Personal Branding</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-content fade-up">
+      <h1>Haekal Maulana A.</h1>
+      <p>Membangun keahlian dan pengalaman di dunia teknologi dan servis perangkat</p>
+    </div>
+  </header>
+
+  <section class="about fade-up">
+    <div class="about-container">
+      <img src="https://source.unsplash.com/400x400/?portrait" alt="Foto Haekal" class="about-img">
+      <div class="about-text">
+        <h2>Tentang Saya</h2>
+        <p>Saya Haekal Maulana A., seseorang yang antusias dalam dunia komputer dan teknologi. Saya telah melakukan berbagai kegiatan seperti instalasi sistem operasi, perbaikan laptop dan printer, serta kunjungan industri untuk menambah wawasan saya di bidang teknis.</p>
+        <p>Email: <a href="mailto:Fidididi@gmail.com">Fidididi@gmail.com</a></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="activities">
+    <h2 class="fade-up">Kegiatan Saya</h2>
+    <div class="activity-grid">
+      <div class="activity-card fade-up">
+        <img src="https://source.unsplash.com/600x400/?windows,computer" alt="Menginstal Ulang Windows">
+        <div class="activity-info">
+          <h3>Menginstal Ulang Windows</h3>
+          <p>Melakukan instalasi ulang sistem operasi agar performa perangkat kembali optimal.</p>
+        </div>
+      </div>
+      <div class="activity-card fade-up">
+        <img src="https://source.unsplash.com/600x400/?laptop,repair" alt="Service Laptop">
+        <div class="activity-info">
+          <h3>Service Laptop</h3>
+          <p>Memperbaiki dan membersihkan perangkat laptop agar berfungsi dengan baik.</p>
+        </div>
+      </div>
+      <div class="activity-card fade-up">
+        <img src="https://source.unsplash.com/600x400/?printer,office" alt="Service Printer">
+        <div class="activity-info">
+          <h3>Service Printer</h3>
+          <p>Menangani perawatan dan perbaikan printer untuk kebutuhan kantor dan personal.</p>
+        </div>
+      </div>
+      <div class="activity-card fade-up">
+        <img src="https://source.unsplash.com/600x400/?factory,industry" alt="Kunjungan ke Pabrik">
+        <div class="activity-info">
+          <h3>Kunjungan ke Pabrik</h3>
+          <p>Mengunjungi pabrik untuk memahami proses produksi dan teknologi yang digunakan.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Haekal Maulana A. • Dibuat dengan semangat dan kreativitas 💙</p>
+  </footer>
+
+  <script>
+    // Fade-up animation saat scroll
+    const fadeUps = document.querySelectorAll('.fade-up');
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) entry.target.classList.add('visible');
+      });
+    }, { threshold: 0.1 });
+
+    fadeUps.forEach(el => observer.observe(el));
+  </script>
+</body>
+</html>
